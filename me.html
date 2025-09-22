@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Me</title>
+  <meta name="description" content="Personal portfolio of a young Ghanaian web developer passionate about front-end development, web design, and robotics.">
+  <link rel="icon" href="./favicon.ico" type="image/x-icon">
+  <link href="https://fonts.cdnfonts.com/css/bebas-neue" rel="stylesheet" />
+  <link href="https://fonts.cdnfonts.com/css/montserrat" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <style>
+    * {
+      padding: 0;
+      margin: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: black;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    nav {
+      background-color: #c6a700;
+      padding: 10px 20px;
+      position: relative;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    nav ul li {
+      display: inline-block;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      font-weight: bold;
+      color: black;
+      padding: 10px 15px;
+      display: block;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+      
+      transform: scale(1.05);
+    }
+
+    #menu {
+      display: none;
+      cursor: pointer;
+    }
+
+    .Gen {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 20px;
+      gap: 20px;
+    }
+
+    .con1, .con2 {
+      flex: 1 1 45%;
+      min-width: 280px;
+      text-align: center;
+    }
+
+    h1 {
+      color: #c6a700;
+      font-family: "Bebas Neue", cursive;
+      font-size: 50px;
+      font-weight: 500;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    p {
+      color: white;
+      font-size: 16px;
+      line-height: 1.6;
+      text-align: left;
+    }
+
+    .con2 img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 10px;
+     
+    }
+
+    
+
+    
+    .skills {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+
+    .skills  h2 {
+      color: #c6a700;
+      font-family: "Bebas Neue", cursive;
+      font-size: 50px;
+      font-weight: 500;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+ 
+
+    .cards {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .card {
+     
+      border: 1px solid #c6a700;
+      border-radius: 10px;
+      padding: 20px;
+      width: 250px;
+      text-align: center;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0px 4px 15px rgba(198, 167, 0, 0.4);
+    }
+
+    .card i {
+      font-size: 40px;
+      color: #c6a700;
+      margin-bottom: 15px;
+    }
+
+    .card h3 {
+      color: white;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      color: #ccc;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+    footer {
+    
+      padding: 20px;
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    footer p {
+      color: #c6a700;
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+      
+
+    .socials a {
+      color: #c6a700;
+      margin: 0 10px;
+      font-size: 18px;
+      transition: 0.3s;
+    }
+
+    .socials a:hover {
+      color: white;
+    }
+
+    
+    @media (max-width: 768px) {
+      nav {
+        flex-direction: row;
+        padding: 15px 30px;
+      }
+
+      nav #menu {
+        display: block;
+        text-align: right;
+      }
+
+      nav ul {
+        position: absolute;
+        top: 60px;
+        right: 30px;
+        background: #c6a700;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        padding: 20px;
+        border-radius: 8px;
+        display: none;
+      }
+
+      nav:hover ul {
+        display: flex;
+      }
+
+      nav ul li {
+        width: 100%;
+      }
+
+      nav ul li a {
+        display: block;
+        width: 100%;
+        padding: 10px;
+       
+      }
+
+      .Gen {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      p {
+        text-align: justify;
+      }
+
+      .cards {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <ul>
+      <li><a href="./index.html">Home</a></li>
+      <li><a href="./me.html">About Me</a></li>
+      <li><a href="./myworks.html">My Works</a></li>
+      <li><a href="./contact.html">Contact Me</a></li>
+    </ul>    
+    <div id="menu"><strong>&#9776;</strong></div>
+  </nav>
+
+  <div class="Gen">
+    <div class="con1">
+      <h1>ABOUT ME</h1>
+      <p>
+        I am a young Ghanaian web developer and a current student of St. Thomas Aquinas Senior High School. 
+        With a strong passion for technology, I have been actively involved in front-end development and web 
+        design for the past two years. My journey into the world of technology began at an early age, driven 
+        by curiosity and a desire to understand how things work. This curiosity eventually led me to explore 
+        programming and expand my knowledge in the broader tech space. <br><br>
+        In addition to web development, I have a budding interest in robotics, which complements my technical 
+        skills and fuels my drive to innovate. Although still at the secondary level, I am steadily building a 
+        foundation that will allow me to pursue greater opportunities in the technology industry. <br><br>
+        Beyond academics and technology, I enjoy gaming and listening to music, both of which help me relax 
+        and spark creativity. My ambition is to continue growing my skills, contribute to impactful digital 
+        solutions, and inspire other young people to embrace technology as a tool for shaping the future.
+      </p>
+    </div>
+    <div class="con2">
+      <img src="./Snapchat-777897785.jpg" alt="My Portrait">
+    </div>
+  </div>
+
+
+  <section class="skills">
+    <h2>My Skills</h2>
+    <div class="cards">
+     
+      <div class="card">
+        <i class="fab fa-html5"></i>
+        <h3>HTML</h3>
+        <p>Strong foundation in building web structures with semantic, accessible HTML5 markup.</p>
+      </div>
+      <div class="card">
+        <i class="fab fa-css3-alt"></i>
+        <h3>CSS</h3>
+        <p>Experience with modern styling techniques, responsive layouts, and clean design principles.</p>
+      </div>
+      <div class="card">
+        <i class="fab fa-js"></i>
+        <h3>JavaScript</h3>
+        <p>Ability to add interactivity and dynamic functionality to web applications.</p>
+      </div>
+    </div>
+  </section>
+
+ 
+  <footer>
+      <p>&copy; 2025 Mark William Portfolio. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>

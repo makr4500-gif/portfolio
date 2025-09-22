@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Me</title>
+  <meta name="description" content="Contact page of Mark, a young Ghanaian web developer.">
+  <link rel="icon" href="./favicon.ico" type="image/x-icon">
+  <link href="https://fonts.cdnfonts.com/css/bebas-neue" rel="stylesheet" />
+  <link href="https://fonts.cdnfonts.com/css/montserrat" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <style>
+    *{
+        padding: 0px;
+        margin: 0px;
+        box-sizing: border-box;
+    }
+        nav {
+        background-color: #c6a700;
+        padding: 10px 20px;
+        text-align: center;
+        width: 100%;
+      }
+      ul {
+        list-style: none;
+      }
+      
+      ul li {
+        display: inline-block;
+      }
+      ul a {
+        text-decoration: none;
+        font-weight: bold;
+        color: rgb(0, 0, 0);
+        padding: 10px 20px;
+        display: block;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        transition: 0.3s;
+      }
+      
+
+    nav ul li a:hover {
+      
+      transform: scale(1.05);
+    }
+  #menu {
+        display: none;
+      }
+
+  
+
+@media (max-width: 500px) {
+
+  
+  nav {
+    flex-direction: row;
+   
+    padding: 15px 30px;
+    
+  }
+
+  nav #menu {
+    display: block;
+    text-align: right;
+   
+  }
+
+  nav ul {
+    position: absolute;
+    top: 60px;
+    right: 30px;
+    background: #c6a700;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 20px;
+    border-radius: 8px;
+    display: none;
+  }
+
+  nav:hover ul {
+    display: flex;
+  }
+
+  nav ul li {
+    width: 100%;
+  }
+
+  nav ul li a {
+    display: block;
+    width: 100%;
+    padding: 10px;
+  }
+  .ww {
+        margin-top: 300px;
+        margin-left: 50px;
+       padding: auto;
+        
+      }
+ 
+}
+ 
+
+body{
+    background-image: url(./cpp.jpg);
+    background-size: cover;
+}
+    
+    .hero {background-repeat: no-repeat;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .hero h1 {
+      color: #c6a700;
+      font-family: "Bebas Neue", cursive;
+      font-size: 50px;
+      font-weight: 500;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .contact {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 40px;
+      padding: 60px 20px;
+    }
+
+    .contact-form {
+      background-color: #c6a700;
+      border: 1px solid #c6a700;
+      border-radius: 10px;
+      padding: 30px;
+      flex: 1 1 400px;
+      max-width: 500px;
+    }
+
+    .contact-form h2 {
+      color: #000000;
+      font-family: "Bebas Neue", cursive;
+      margin-bottom: 20px;
+      font-size: 32px;
+      text-align: center;
+    }
+
+    .contact-form label {
+      color: rgb(0, 0, 0);
+      font-size: 14px;
+      margin-bottom: 5px;
+      display: block;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      background: black;
+      border: 1px solid #c6a700;
+      border-radius: 5px;
+      color: white;
+      font-size: 14px;
+    }
+
+    .contact-form textarea {
+      resize: none;
+      min-height: 120px;
+    }
+
+    .contact-form button {
+      background: #000000;
+      color: #c6a700;
+      border: none;
+      padding: 12px;
+      width: 100%;
+      border-radius: 5px;
+      font-weight: bold;
+      font-size: 15px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .contact-form button:hover {
+      opacity: 0.8;
+    }
+
+    .contact-info {
+      flex: 1 1 300px;
+      color: white;
+      max-width: 400px;
+      padding: 20px;
+    }
+
+    .contact-info h2 {
+      color: #c6a700;
+      font-family: "Bebas Neue", cursive;
+      margin-bottom: 20px;
+      font-size: 32px;
+    }
+
+    .contact-info p {
+      margin-bottom: 15px;
+      font-size: 15px;
+      line-height: 1.5;
+    }
+
+    .contact-info i {
+      color: #c6a700;
+      margin-right: 10px;
+    }
+
+  
+    footer {
+    
+      padding: 20px;
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    footer p {
+      color: #c6a700;
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+
+
+    @media (max-width: 768px) {
+      .contact {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <ul>
+      <li><a href="./index.html">Home</a></li>
+      <li><a href="./about.html">About Me</a></li>
+      <li><a href="./myworks.html">My Works</a></li>
+      <li><a href="./contact.html">Contact Me</a></li>
+    </ul>
+     <div id="menu"><strong>&#9776;</strong></div>
+  </nav>
+
+  
+  <section class="hero">
+    <h1>Contact Me</h1>
+  </section>
+
+  
+  <section class="contact">
+    
+    <div class="contact-form">
+      <h2>Send Me a Message</h2>
+      <form action="" method="POST">
+        <label for="name">Your Name</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Your Email</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="message">Your Message</label>
+        <textarea id="message" name="message" required></textarea>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+
+  
+    <div class="contact-info">
+      <h2>Get In Touch</h2>
+      <p><i class="fas fa-envelope"></i> Email: makr4500@gmil.com</p>
+      <p><i class="fas fa-phone"></i> Phone: +233 265 581 878</p>
+      <p><i class="fas fa-map-marker-alt"></i> Location: Accra, Ghana</p>
+
+    
+    </div>
+  </section>
+
+  <footer>
+      <p>&copy; 2025 Mark William Portfolio. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
